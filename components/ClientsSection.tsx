@@ -39,6 +39,10 @@ const clients = [
     name: "SVD Infra Developeres",
     logo: "/images/clients/svd.png",
   },
+  {
+    name: "Sudhakara Infra Tech",
+    logo: "/images/clients/sudhakara.png",
+  },
 
 ];
 
